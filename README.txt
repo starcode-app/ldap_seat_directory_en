@@ -25,12 +25,6 @@ Default admin account
 - Default: admin / 1234
 - Change this before using in any real environment.
 
-Clean GitHub Version
-- No preset personal contact data.
-- No preset phone line data.
-- No demo seat data.
-- Only a blank Floor 1 is created by schema.sql.
-
 Main Features
 - LDAP contact directory
 - Floor view
