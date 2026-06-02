@@ -1,0 +1,39 @@
+pages/01_contact/contact_cards.php
+pages/01_contact/contact_cards_user.php
+pages/01_contact/contact_form.php
+pages/01_contact/update_contact.php
+pages/02_floor_view/floor_view.php
+pages/02_floor_view/seat_detail.php
+pages/03_floor_edit/bind_contact_modal.php
+pages/03_floor_edit/bind_object_contact.php
+pages/03_floor_edit/create_object.php
+pages/03_floor_edit/delete_object.php
+pages/03_floor_edit/delete_objects.php
+pages/03_floor_edit/floor_editor.php
+pages/03_floor_edit/object_prop.php
+pages/03_floor_edit/object_prop_multi.php
+pages/03_floor_edit/save_object_position.php
+pages/03_floor_edit/update_object.php
+pages/03_floor_edit/update_objects_style.php
+pages/04_floor_design/create_floor.php
+pages/04_floor_design/create_layer.php
+pages/04_floor_design/delete_layer.php
+pages/04_floor_design/floor_design.php
+pages/04_floor_design/save_floor_cells.php
+pages/04_floor_design/save_layer_position.php
+pages/04_floor_design/update_floor_settings.php
+pages/05_hidden/hidden_contacts.php
+pages/05_hidden/set_contact_hidden.php
+pages/06_phone_line/delete_phone_line.php
+pages/06_phone_line/phone_lines.php
+pages/06_phone_line/save_phone_line.php
+pages/07_ldap/ldap_settings.php
+pages/07_ldap/save_settings.php
+pages/07_ldap/sync_ldap.php
+pages/07_ldap/test_ldap.php
+
+本版Add：
+管理Login：admin_login.php、admin_logout.php、admin.txt
+DirectoryExport CSV：pages/01_contact/export_csv.php
+Phone LinesExport CSV：pages/06_phone_line/export_csv.php
+SQLite 備份：pages/07_ldap/backup_db.php

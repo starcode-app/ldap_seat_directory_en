@@ -1,0 +1,18 @@
+元件維護順序建議：
+
+01 wall.php           Wall
+02 door.php           Right Door
+03 door_left.php      Left Door
+04 window_single.php  Single Window
+05 window_double.php  Double Window
+06 pillar.php         Pillar
+07 stairs.php         Stairs
+08 elevator.php       Elevator
+09 toilet.php         WC
+10 fire.php           Fire
+11 camera.php         Camera
+12 label.php          Text
+
+目前程式仍以檔名載入元件，不改成 01_xxx.php，避免破壞既有 item_type。
+要Add元件：Add一個 php 檔，再到 svg_icons.php 的 allowed 清單加入Type。
+要移除元件：先從Room Layout按鈕移除，再Confirm資料庫沒有舊 item_type。
